@@ -1,0 +1,462 @@
+{
+  "path": {
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/shader/edgeLight.effect": [
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/standard-vs.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/legacy/input-standard.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/legacy/decode-standard.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/legacy/decode-base.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/common/common-define.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/common/data/unpack.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/legacy/morph.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/functionalities/morph-animation.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/uniforms/cc-morph.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/legacy/skinning.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/uniforms/cc-skinning.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/functionalities/skinning-animation-lbs.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/uniforms/cc-global.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/legacy/local-batch.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/uniforms/cc-local-batched.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/uniforms/cc-local.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/functionalities/world-transform.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/shared-ubos.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/legacy/fog-vs.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/legacy/fog-base.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/functionalities/fog.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/common/effect/fog.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/legacy/shadow-map-vs.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/uniforms/cc-shadow.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/legacy/shadow-map-base.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/functionalities/shadow-map.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/uniforms/cc-csm.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/common/math/coordinates.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/uniforms/cc-shadow-map.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/common/data/packing.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/common/shadow/native-pcf.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/legacy/lightingmap-vs.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/standard-fs.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/legacy/shading-standard-base.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/common/color/gamma.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/common/texture/texture-lod.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/uniforms/cc-environment.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/common/math/number.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/common/lighting/functions.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/uniforms/cc-diffusemap.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/uniforms/cc-reflection-probe.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/functionalities/probe.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/legacy/sh-fs.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/uniforms/cc-sh.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/functionalities/sh.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/legacy/output-standard.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/common/color/aces.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/legacy/fog-fs.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/legacy/shadow-map-fs.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/legacy/lightingmap-fs.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/uniforms/cc-light-map.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/common/lighting/light-map.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/shadow-caster-vs.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/shadow-caster-fs.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/standard-vs.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/legacy/input-standard.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/legacy/decode-standard.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/legacy/decode-base.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/common/common-define.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/common/data/unpack.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/legacy/morph.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/functionalities/morph-animation.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/uniforms/cc-morph.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/legacy/skinning.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/uniforms/cc-skinning.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/functionalities/skinning-animation-lbs.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/uniforms/cc-global.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/legacy/local-batch.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/uniforms/cc-local-batched.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/uniforms/cc-local.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/functionalities/world-transform.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/shared-ubos.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/legacy/fog-vs.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/legacy/fog-base.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/functionalities/fog.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/common/effect/fog.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/legacy/shadow-map-vs.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/uniforms/cc-shadow.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/legacy/shadow-map-base.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/functionalities/shadow-map.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/uniforms/cc-csm.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/common/math/coordinates.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/uniforms/cc-shadow-map.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/common/data/packing.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/common/shadow/native-pcf.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/legacy/lightingmap-vs.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/standard-fs.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/legacy/shading-standard-base.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/common/color/gamma.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/common/texture/texture-lod.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/uniforms/cc-environment.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/common/math/number.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/common/lighting/functions.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/uniforms/cc-diffusemap.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/uniforms/cc-reflection-probe.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/functionalities/probe.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/legacy/sh-fs.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/uniforms/cc-sh.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/functionalities/sh.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/legacy/output-standard.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/common/color/aces.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/legacy/fog-fs.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/legacy/shadow-map-fs.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/legacy/lightingmap-fs.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/uniforms/cc-light-map.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/common/lighting/light-map.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/shadow-caster-vs.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/shadow-caster-fs.chunk"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/shader/toonWater.effect": [
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/unlit-vs.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/legacy/input-standard.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/legacy/decode-standard.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/legacy/decode-base.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/common/common-define.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/common/data/unpack.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/legacy/morph.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/functionalities/morph-animation.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/uniforms/cc-morph.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/legacy/skinning.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/uniforms/cc-skinning.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/functionalities/skinning-animation-lbs.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/uniforms/cc-global.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/legacy/local-batch.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/uniforms/cc-local-batched.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/uniforms/cc-local.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/functionalities/world-transform.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/legacy/fog-vs.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/legacy/fog-base.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/functionalities/fog.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/common/effect/fog.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/legacy/shadow-map-vs.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/uniforms/cc-shadow.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/legacy/shadow-map-base.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/functionalities/shadow-map.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/uniforms/cc-csm.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/common/math/coordinates.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/builtin/uniforms/cc-shadow-map.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/common/data/packing.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/common/shadow/native-pcf.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/unlit-fs.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/legacy/output.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/common/color/gamma.chunk",
+      "/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/chunks/legacy/fog-fs.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/unlit-vs.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/legacy/input-standard.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/legacy/decode-standard.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/legacy/decode-base.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/common/common-define.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/common/data/unpack.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/legacy/morph.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/functionalities/morph-animation.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/uniforms/cc-morph.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/legacy/skinning.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/uniforms/cc-skinning.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/functionalities/skinning-animation-lbs.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/uniforms/cc-global.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/legacy/local-batch.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/uniforms/cc-local-batched.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/uniforms/cc-local.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/functionalities/world-transform.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/legacy/fog-vs.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/legacy/fog-base.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/functionalities/fog.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/common/effect/fog.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/legacy/shadow-map-vs.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/uniforms/cc-shadow.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/legacy/shadow-map-base.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/functionalities/shadow-map.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/uniforms/cc-csm.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/common/math/coordinates.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/builtin/uniforms/cc-shadow-map.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/common/data/packing.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/common/shadow/native-pcf.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/unlit-fs.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/legacy/output.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/common/color/gamma.chunk",
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/chunks/legacy/fog-fs.chunk"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/model/fruit/hamimelon/hamimelon.FBX@c7c38": [
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/model/fruit/hamimelon/hamimelon.jpg"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/gameStart/gameStart.plist": [
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/gameStart/gameStart.png"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/res/texture/fight/fightFont01c.fnt": [
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/res/texture/fight/fightFont01c_0.png"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/res/texture/fight/fightFont02c.fnt": [
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/res/texture/fight/fightFont02c_0.png"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/res/texture/fight/fightFont04c.fnt": [
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/res/texture/fight/fightFont04c_0.png"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/res/texture/fight/fightFont03b.fnt": [
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/res/texture/fight/fightFont03b_0.png"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/res/texture/fight/fightFont05b.fnt": [
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/res/texture/fight/fightFont05b_0.png"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/res/texture/fight/fightFont06b.fnt": [
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/res/texture/fight/fightFont06b_0.png"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/res/texture/fight/fightFontRed.fnt": [
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/res/texture/fight/fightFontRed_0.png"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/res/texture/fight/fightFontScore01.fnt": [
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/res/texture/fight/fightFontScore01_0.png"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/res/texture/settlement/settlementFontScore.fnt": [
+      "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/res/texture/settlement/settlementFontScore_0.png"
+    ]
+  },
+  "uuid": {
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/animation/settlement/shinningmaterial.mtl": [
+      "d1346436-ac96-4271-b863-1f4fdead95b0"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/bomb/bombTrail01.mtl": [
+      "971bdb23-3ff6-43eb-b422-1c30165a3663"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/boom/boom.mtl": [
+      "1baf0fc9-befa-459c-8bdd-af1a450a0319"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/boom/boomDirection01.mtl": [
+      "a3cd009f-0ab0-420d-9278-b9fdab939bbc"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/boom/boomLight01.mtl": [
+      "a3cd009f-0ab0-420d-9278-b9fdab939bbc"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/boom/boomLight02.mtl": [
+      "a3cd009f-0ab0-420d-9278-b9fdab939bbc"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/boom/boomLight03.mtl": [
+      "d1346436-ac96-4271-b863-1f4fdead95b0"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/boom/boomLight04.mtl": [
+      "a3cd009f-0ab0-420d-9278-b9fdab939bbc"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/boom/boomLight05.mtl": [
+      "a3cd009f-0ab0-420d-9278-b9fdab939bbc"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/choose/blueLight.mtl": [
+      "1baf0fc9-befa-459c-8bdd-af1a450a0319"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/chooseBgBox/chooseBgBox42.mtl": [
+      "d1346436-ac96-4271-b863-1f4fdead95b0"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/chooseNew/chooseImgLight.mtl": [
+      "d1346436-ac96-4271-b863-1f4fdead95b0"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/chooseNew/huan1.mtl": [
+      "d1346436-ac96-4271-b863-1f4fdead95b0"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/chooseNew/smallglowcyan.mtl": [
+      "d1346436-ac96-4271-b863-1f4fdead95b0"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/chooseNew/sparks01.mtl": [
+      "d1346436-ac96-4271-b863-1f4fdead95b0"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/clockBoom/blackLight.mtl": [
+      "a3cd009f-0ab0-420d-9278-b9fdab939bbc"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/clockBoom/blueLight.mtl": [
+      "a3cd009f-0ab0-420d-9278-b9fdab939bbc"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/clockBoom/clockBoom01.mtl": [
+      "971bdb23-3ff6-43eb-b422-1c30165a3663"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/clockBoom/clockLight.mtl": [
+      "a3cd009f-0ab0-420d-9278-b9fdab939bbc"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/clockBoom/clockLightA.mtl": [
+      "a3cd009f-0ab0-420d-9278-b9fdab939bbc"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/gameStart/add.mtl": [
+      "60f7195c-ec2a-45eb-ba94-8955f60e81d0"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/gameStart/glow_blue3.mtl": [
+      "d1346436-ac96-4271-b863-1f4fdead95b0"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/heartBoom/heartBoom01.mtl": [
+      "971bdb23-3ff6-43eb-b422-1c30165a3663"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/heartBoom/heartLight01.mtl": [
+      "971bdb23-3ff6-43eb-b422-1c30165a3663"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/heartBoom/heartStar01.mtl": [
+      "971bdb23-3ff6-43eb-b422-1c30165a3663"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/scene/sceneLight01.mtl": [
+      "971bdb23-3ff6-43eb-b422-1c30165a3663"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/settlementNew/dot.mtl": [
+      "d1346436-ac96-4271-b863-1f4fdead95b0"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/settlementNew/lightMaterial.mtl": [
+      "60f7195c-ec2a-45eb-ba94-8955f60e81d0"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/settlementNew/settlementFontGameover01.mtl": [
+      "d1346436-ac96-4271-b863-1f4fdead95b0"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/superBomb/bigBomb.mtl": [
+      "971bdb23-3ff6-43eb-b422-1c30165a3663"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/superBomb/superBigBomb01.mtl": [
+      "d1346436-ac96-4271-b863-1f4fdead95b0"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/superBomb/superBigLight01.mtl": [
+      "a3cd009f-0ab0-420d-9278-b9fdab939bbc"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/superBomb/superBigLight02.mtl": [
+      "a3cd009f-0ab0-420d-9278-b9fdab939bbc"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/superBomb/superBomb.mtl": [
+      "d1346436-ac96-4271-b863-1f4fdead95b0"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/superBomb/superBomb01.mtl": [
+      "a3cd009f-0ab0-420d-9278-b9fdab939bbc"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/superCut/superCut.mtl": [
+      "a3cd009f-0ab0-420d-9278-b9fdab939bbc"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/superCut/superLight01.mtl": [
+      "971bdb23-3ff6-43eb-b422-1c30165a3663"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/model/bomb/bomb.mtl": [
+      "f05138ce-35a3-4932-8597-081801843515"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/model/clock/clock.mtl": [
+      "f05138ce-35a3-4932-8597-081801843515"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/model/heart/heart.mtl": [
+      "f05138ce-35a3-4932-8597-081801843515"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/model/heart/heartA.mtl": [
+      "d1346436-ac96-4271-b863-1f4fdead95b0"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/bomb/bigBoom/bigBoom01.mtl": [
+      "971bdb23-3ff6-43eb-b422-1c30165a3663"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/bomb/bigBoom/bigBoom02.mtl": [
+      "971bdb23-3ff6-43eb-b422-1c30165a3663"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/bomb/bigBoom/bigBoom03.mtl": [
+      "a3cd009f-0ab0-420d-9278-b9fdab939bbc"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/boom/greenBoom/greenBoom01.mtl": [
+      "d1346436-ac96-4271-b863-1f4fdead95b0"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/boom/greenBoom/greenBoom02.mtl": [
+      "d1346436-ac96-4271-b863-1f4fdead95b0"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/boom/greenBoom/greenBoomLight01.mtl": [
+      "a3cd009f-0ab0-420d-9278-b9fdab939bbc"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/boom/greenBoom/greenLight01.mtl": [
+      "971bdb23-3ff6-43eb-b422-1c30165a3663"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/boom/greenBoom/greenLightTrail01.mtl": [
+      "17debcc3-0a6b-4b8a-b00b-dc58b885581e"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/boom/orangeBoom/orangeBoom01.mtl": [
+      "d1346436-ac96-4271-b863-1f4fdead95b0"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/boom/orangeBoom/orangeBoom02.mtl": [
+      "d1346436-ac96-4271-b863-1f4fdead95b0"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/boom/orangeBoom/orangeBoomLight01.mtl": [
+      "a3cd009f-0ab0-420d-9278-b9fdab939bbc"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/boom/orangeBoom/orangeLight01.mtl": [
+      "971bdb23-3ff6-43eb-b422-1c30165a3663"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/boom/redBoom/redBoom01.mtl": [
+      "d1346436-ac96-4271-b863-1f4fdead95b0"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/boom/redBoom/redBoom02.mtl": [
+      "d1346436-ac96-4271-b863-1f4fdead95b0"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/boom/redBoom/redBoomLight01.mtl": [
+      "a3cd009f-0ab0-420d-9278-b9fdab939bbc"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/boom/redBoom/redLight01.mtl": [
+      "971bdb23-3ff6-43eb-b422-1c30165a3663"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/boom/redBoom/redLight011.mtl": [
+      "d1346436-ac96-4271-b863-1f4fdead95b0"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/boom/whiteBoom/whiteBoom01.mtl": [
+      "d1346436-ac96-4271-b863-1f4fdead95b0"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/boom/whiteBoom/whiteBoom02.mtl": [
+      "d1346436-ac96-4271-b863-1f4fdead95b0"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/boom/whiteBoom/whiteBoomLight01.mtl": [
+      "a3cd009f-0ab0-420d-9278-b9fdab939bbc"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/boom/whiteBoom/whiteLight01.mtl": [
+      "971bdb23-3ff6-43eb-b422-1c30165a3663"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/boom/yellowBoom/yellowBoom01.mtl": [
+      "d1346436-ac96-4271-b863-1f4fdead95b0"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/boom/yellowBoom/yellowBoom02.mtl": [
+      "d1346436-ac96-4271-b863-1f4fdead95b0"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/boom/whiteBoom/whiteLightTrail01.mtl": [
+      "17debcc3-0a6b-4b8a-b00b-dc58b885581e"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/boom/yellowBoom/yellowBoomLight01.mtl": [
+      "a3cd009f-0ab0-420d-9278-b9fdab939bbc"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/effect/boom/yellowBoom/yellowLight01.mtl": [
+      "971bdb23-3ff6-43eb-b422-1c30165a3663"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/model/fruit/apple/apple.mtl": [
+      "1baf0fc9-befa-459c-8bdd-af1a450a0319"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/model/fruit/apple/appleGreen.mtl": [
+      "1baf0fc9-befa-459c-8bdd-af1a450a0319"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/model/fruit/apple/appleRed.mtl": [
+      "1baf0fc9-befa-459c-8bdd-af1a450a0319"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/model/fruit/banana/banana.mtl": [
+      "1baf0fc9-befa-459c-8bdd-af1a450a0319"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/model/fruit/durian/durian.mtl": [
+      "1baf0fc9-befa-459c-8bdd-af1a450a0319"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/model/fruit/hamimelon/Material #29.mtl": [
+      "1baf0fc9-befa-459c-8bdd-af1a450a0319"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/model/fruit/hamimelon/hamimelon.mtl": [
+      "1baf0fc9-befa-459c-8bdd-af1a450a0319"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/model/fruit/orange/orange-001.mtl": [
+      "f05138ce-35a3-4932-8597-081801843515"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/model/fruit/orange/orange.mtl": [
+      "c8f66d17-351a-48da-a12c-0212d28575c4"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/model/fruit/pineapple/pineapple.mtl": [
+      "1baf0fc9-befa-459c-8bdd-af1a450a0319"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/model/fruit/strawberry/strawberry.mtl": [
+      "1baf0fc9-befa-459c-8bdd-af1a450a0319"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/model/fruit/watermelon/watermelon-001.mtl": [
+      "a7612b54-35e3-4238-a1a9-4a7b54635839"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/model/fruit/watermelon/watermelon.mtl": [
+      "c8f66d17-351a-48da-a12c-0212d28575c4"
+    ],
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/res/texture/fight/fightFontRed_111.labelatlas": [
+      "99f888c3-fd8d-48bb-b589-4053a37d8879@f9941"
+    ]
+  }
+}

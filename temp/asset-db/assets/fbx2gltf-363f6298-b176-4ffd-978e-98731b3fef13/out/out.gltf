@@ -1,0 +1,386 @@
+{
+    "asset": {
+        "generator": "FBX2glTF v0.9.7",
+        "version": "2.0"
+    },
+    "scene": 0,
+    "buffers": [
+        {
+            "byteLength": 41448,
+            "uri": "buffer.bin"
+        }
+    ],
+    "bufferViews": [
+        {
+            "buffer": 0,
+            "byteLength": 4212,
+            "byteOffset": 0,
+            "target": 34963
+        },
+        {
+            "buffer": 0,
+            "byteLength": 5256,
+            "byteOffset": 4212,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteLength": 5256,
+            "byteOffset": 9468,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteLength": 3504,
+            "byteOffset": 14724,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteLength": 1728,
+            "byteOffset": 18228,
+            "target": 34963
+        },
+        {
+            "buffer": 0,
+            "byteLength": 2724,
+            "byteOffset": 19956,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteLength": 2724,
+            "byteOffset": 22680,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteLength": 1816,
+            "byteOffset": 25404,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteLength": 2772,
+            "byteOffset": 27220,
+            "target": 34963
+        },
+        {
+            "buffer": 0,
+            "byteLength": 4296,
+            "byteOffset": 29992,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteLength": 4296,
+            "byteOffset": 34288,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteLength": 2864,
+            "byteOffset": 38584,
+            "target": 34962
+        }
+    ],
+    "scenes": [
+        {
+            "name": "Root Scene",
+            "nodes": [
+                0
+            ]
+        }
+    ],
+    "accessors": [
+        {
+            "componentType": 5123,
+            "type": "SCALAR",
+            "count": 2106,
+            "bufferView": 0,
+            "byteOffset": 0
+        },
+        {
+            "componentType": 5126,
+            "type": "VEC3",
+            "count": 438,
+            "bufferView": 1,
+            "byteOffset": 0,
+            "min": [
+                -0.00337138772010803,
+                -0.00359079940244555,
+                -0.00337138795293868
+            ],
+            "max": [
+                0.00337138725444674,
+                0.0046986136585474,
+                0.00337138725444674
+            ]
+        },
+        {
+            "componentType": 5126,
+            "type": "VEC3",
+            "count": 438,
+            "bufferView": 2,
+            "byteOffset": 0
+        },
+        {
+            "componentType": 5126,
+            "type": "VEC2",
+            "count": 438,
+            "bufferView": 3,
+            "byteOffset": 0
+        },
+        {
+            "componentType": 5123,
+            "type": "SCALAR",
+            "count": 864,
+            "bufferView": 4,
+            "byteOffset": 0
+        },
+        {
+            "componentType": 5126,
+            "type": "VEC3",
+            "count": 227,
+            "bufferView": 5,
+            "byteOffset": 0,
+            "min": [
+                -0.00337138772010803,
+                -0.00359079986810684,
+                -0.00337138795293868
+            ],
+            "max": [
+                4.78494133204777e-10,
+                0.00359079893678427,
+                0.00337138772010803
+            ]
+        },
+        {
+            "componentType": 5126,
+            "type": "VEC3",
+            "count": 227,
+            "bufferView": 6,
+            "byteOffset": 0
+        },
+        {
+            "componentType": 5126,
+            "type": "VEC2",
+            "count": 227,
+            "bufferView": 7,
+            "byteOffset": 0
+        },
+        {
+            "componentType": 5123,
+            "type": "SCALAR",
+            "count": 1386,
+            "bufferView": 8,
+            "byteOffset": 0
+        },
+        {
+            "componentType": 5126,
+            "type": "VEC3",
+            "count": 358,
+            "bufferView": 9,
+            "byteOffset": 0,
+            "min": [
+                -0.000395979586755857,
+                -0.00359079940244555,
+                -0.00337138795293868
+            ],
+            "max": [
+                0.00337138725444674,
+                0.0046986136585474,
+                0.00337138725444674
+            ]
+        },
+        {
+            "componentType": 5126,
+            "type": "VEC3",
+            "count": 358,
+            "bufferView": 10,
+            "byteOffset": 0
+        },
+        {
+            "componentType": 5126,
+            "type": "VEC2",
+            "count": 358,
+            "bufferView": 11,
+            "byteOffset": 0
+        }
+    ],
+    "images": [
+        {
+            "name": "hamimelon",
+            "uri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8/5+hHgAHggJ/PchI7wAAAABJRU5ErkJggg=="
+        }
+    ],
+    "samplers": [
+        {}
+    ],
+    "textures": [
+        {
+            "name": "hamimelon",
+            "sampler": 0,
+            "source": 0
+        }
+    ],
+    "materials": [
+        {
+            "name": "hamimelon",
+            "alphaMode": "OPAQUE",
+            "extras": {
+                "fromFBX": {
+                    "shadingModel": "Phong",
+                    "isTruePBR": false
+                }
+            },
+            "pbrMetallicRoughness": {
+                "baseColorTexture": {
+                    "index": 0,
+                    "texCoord": 0
+                },
+                "baseColorFactor": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                "metallicFactor": 0.400000005960464,
+                "roughnessFactor": 0.70710676908493
+            }
+        }
+    ],
+    "meshes": [
+        {
+            "name": "hamimelon",
+            "primitives": [
+                {
+                    "material": 0,
+                    "mode": 4,
+                    "attributes": {
+                        "NORMAL": 2,
+                        "POSITION": 1,
+                        "TEXCOORD_0": 3
+                    },
+                    "indices": 0
+                }
+            ]
+        },
+        {
+            "name": "hamimelon01",
+            "primitives": [
+                {
+                    "material": 0,
+                    "mode": 4,
+                    "attributes": {
+                        "NORMAL": 6,
+                        "POSITION": 5,
+                        "TEXCOORD_0": 7
+                    },
+                    "indices": 4
+                }
+            ]
+        },
+        {
+            "name": "hamimelon02",
+            "primitives": [
+                {
+                    "material": 0,
+                    "mode": 4,
+                    "attributes": {
+                        "NORMAL": 10,
+                        "POSITION": 9,
+                        "TEXCOORD_0": 11
+                    },
+                    "indices": 8
+                }
+            ]
+        }
+    ],
+    "nodes": [
+        {
+            "name": "RootNode",
+            "translation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "children": [
+                1,
+                2,
+                3
+            ]
+        },
+        {
+            "name": "hamimelon",
+            "translation": [
+                9.83316349447705e-05,
+                -0.000550195574760437,
+                3.45983242056036e-10
+            ],
+            "rotation": [
+                2.1855694143369e-08,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scale": [
+                2.48994994163513,
+                2.48994994163513,
+                2.48994994163513
+            ],
+            "mesh": 0
+        },
+        {
+            "name": "hamimelon01",
+            "translation": [
+                9.83316349447705e-05,
+                -0.000550195574760437,
+                3.45983242056036e-10
+            ],
+            "rotation": [
+                2.1855694143369e-08,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scale": [
+                2.48994994163513,
+                2.48994994163513,
+                2.48994994163513
+            ],
+            "mesh": 1
+        },
+        {
+            "name": "hamimelon02",
+            "translation": [
+                9.83316349447705e-05,
+                -0.000550195574760437,
+                3.45983242056036e-10
+            ],
+            "rotation": [
+                2.1855694143369e-08,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scale": [
+                2.48994994163513,
+                2.48994994163513,
+                2.48994994163513
+            ],
+            "mesh": 2
+        }
+    ]
+}

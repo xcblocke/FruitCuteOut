@@ -1,0 +1,1961 @@
+{
+  "chunks": {
+    "93ba276ea7b26ffcdc433fab14afc1ed6f05647b": {
+      "imports": {
+        "__unresolved_0": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/base"
+          },
+          "messages": []
+        },
+        "__unresolved_1": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/gfx-webgl"
+          },
+          "messages": []
+        },
+        "__unresolved_10": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/rich-text"
+          },
+          "messages": []
+        },
+        "__unresolved_11": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/mask"
+          },
+          "messages": []
+        },
+        "__unresolved_12": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/graphics"
+          },
+          "messages": []
+        },
+        "__unresolved_13": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/ui-skew"
+          },
+          "messages": []
+        },
+        "__unresolved_14": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/ui"
+          },
+          "messages": []
+        },
+        "__unresolved_15": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/affine-transform"
+          },
+          "messages": []
+        },
+        "__unresolved_16": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/particle"
+          },
+          "messages": []
+        },
+        "__unresolved_17": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/particle-2d"
+          },
+          "messages": []
+        },
+        "__unresolved_18": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/physics-framework"
+          },
+          "messages": []
+        },
+        "__unresolved_19": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/physics-cannon"
+          },
+          "messages": []
+        },
+        "__unresolved_2": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/gfx-webgl2"
+          },
+          "messages": []
+        },
+        "__unresolved_20": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/physics-physx"
+          },
+          "messages": []
+        },
+        "__unresolved_21": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/physics-ammo"
+          },
+          "messages": []
+        },
+        "__unresolved_22": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/physics-builtin"
+          },
+          "messages": []
+        },
+        "__unresolved_23": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/physics-2d-framework"
+          },
+          "messages": []
+        },
+        "__unresolved_24": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/physics-2d-box2d-jsb"
+          },
+          "messages": []
+        },
+        "__unresolved_25": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/physics-2d-box2d"
+          },
+          "messages": []
+        },
+        "__unresolved_26": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/physics-2d-builtin"
+          },
+          "messages": []
+        },
+        "__unresolved_27": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/physics-2d-box2d-wasm"
+          },
+          "messages": []
+        },
+        "__unresolved_28": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/intersection-2d"
+          },
+          "messages": []
+        },
+        "__unresolved_29": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/primitive"
+          },
+          "messages": []
+        },
+        "__unresolved_3": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/gfx-empty"
+          },
+          "messages": []
+        },
+        "__unresolved_30": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/profiler"
+          },
+          "messages": []
+        },
+        "__unresolved_31": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/geometry-renderer"
+          },
+          "messages": []
+        },
+        "__unresolved_32": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/audio"
+          },
+          "messages": []
+        },
+        "__unresolved_33": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/video"
+          },
+          "messages": []
+        },
+        "__unresolved_34": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/xr"
+          },
+          "messages": []
+        },
+        "__unresolved_35": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/light-probe"
+          },
+          "messages": []
+        },
+        "__unresolved_36": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/terrain"
+          },
+          "messages": []
+        },
+        "__unresolved_37": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/webview"
+          },
+          "messages": []
+        },
+        "__unresolved_38": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/tween"
+          },
+          "messages": []
+        },
+        "__unresolved_39": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/tiled-map"
+          },
+          "messages": []
+        },
+        "__unresolved_4": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/gfx-webgpu"
+          },
+          "messages": []
+        },
+        "__unresolved_40": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/vendor-google"
+          },
+          "messages": []
+        },
+        "__unresolved_41": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/spine"
+          },
+          "messages": []
+        },
+        "__unresolved_42": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/dragon-bones"
+          },
+          "messages": []
+        },
+        "__unresolved_43": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/custom-pipeline"
+          },
+          "messages": []
+        },
+        "__unresolved_44": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/custom-pipeline-post-process"
+          },
+          "messages": []
+        },
+        "__unresolved_45": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/legacy-pipeline"
+          },
+          "messages": []
+        },
+        "__unresolved_5": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/3d"
+          },
+          "messages": []
+        },
+        "__unresolved_6": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/animation"
+          },
+          "messages": []
+        },
+        "__unresolved_7": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/skeletal-animation"
+          },
+          "messages": []
+        },
+        "__unresolved_8": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/2d"
+          },
+          "messages": []
+        },
+        "__unresolved_9": {
+          "resolved": {
+            "type": "external",
+            "specifierOrURL": "cce:/internal/x/cc-fu/sorting"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270442
+    },
+    "10f25daca5a1665545ebc4efbd45bd86fed6143e": {
+      "imports": {
+        "__unresolved_0": {
+          "resolved": {
+            "type": "chunk",
+            "id": "6a5019a719a9014c047e67aa1cf34453ab8392ce"
+          },
+          "messages": []
+        },
+        "__unresolved_1": {
+          "resolved": {
+            "type": "chunk",
+            "id": "de51ae29bdc33d4721612db5b322a18ddcf7dd5c"
+          },
+          "messages": []
+        },
+        "__unresolved_2": {
+          "resolved": {
+            "type": "chunk",
+            "id": "936a458df8c410426dcbc8860ee5a32e64530057"
+          },
+          "messages": []
+        },
+        "__unresolved_3": {
+          "resolved": {
+            "type": "chunk",
+            "id": "60dfea53e1c17502cf4f0661946a964ad3ff0296"
+          },
+          "messages": []
+        },
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270485
+    },
+    "936a458df8c410426dcbc8860ee5a32e64530057": {
+      "imports": {
+        "__unresolved_0": {
+          "resolved": {
+            "type": "chunk",
+            "id": "6a5019a719a9014c047e67aa1cf34453ab8392ce"
+          },
+          "messages": []
+        },
+        "__unresolved_1": {
+          "resolved": {
+            "type": "chunk",
+            "id": "de51ae29bdc33d4721612db5b322a18ddcf7dd5c"
+          },
+          "messages": []
+        },
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270495
+    },
+    "de51ae29bdc33d4721612db5b322a18ddcf7dd5c": {
+      "imports": {
+        "__unresolved_0": {
+          "resolved": {
+            "type": "chunk",
+            "id": "6a5019a719a9014c047e67aa1cf34453ab8392ce"
+          },
+          "messages": []
+        },
+        "__unresolved_1": {
+          "resolved": {
+            "type": "chunk",
+            "id": "f84f3b58ec61e2a9c03c5f86bacdfd0d6a2a3647"
+          },
+          "messages": []
+        },
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270517
+    },
+    "f84f3b58ec61e2a9c03c5f86bacdfd0d6a2a3647": {
+      "imports": {
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270529
+    },
+    "60dfea53e1c17502cf4f0661946a964ad3ff0296": {
+      "imports": {
+        "__unresolved_0": {
+          "resolved": {
+            "type": "chunk",
+            "id": "6a5019a719a9014c047e67aa1cf34453ab8392ce"
+          },
+          "messages": []
+        },
+        "__unresolved_1": {
+          "resolved": {
+            "type": "chunk",
+            "id": "f84f3b58ec61e2a9c03c5f86bacdfd0d6a2a3647"
+          },
+          "messages": []
+        },
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270596
+    },
+    "c107986e77a987fe49f2e4b1c0dcc489194dbd3f": {
+      "imports": {
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270623
+    },
+    "c409ae7f05abd89255b5d9018ee6e7dcda2c480e": {
+      "imports": {
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270630
+    },
+    "fb7a1f87088f0348b43aa126bd425d50ee616eb0": {
+      "imports": {
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270634
+    },
+    "50c8b98ccf4ffd4532c136d8253c7c01c994c0a6": {
+      "imports": {
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270637
+    },
+    "4aeea3de7eda0a977005df1234b8b384f90d0d82": {
+      "imports": {
+        "__unresolved_0": {
+          "resolved": {
+            "type": "chunk",
+            "id": "6a5019a719a9014c047e67aa1cf34453ab8392ce"
+          },
+          "messages": []
+        },
+        "__unresolved_1": {
+          "resolved": {
+            "type": "chunk",
+            "id": "f69e59cb44e8bb30282e1b695a231d28ef86d6d4"
+          },
+          "messages": []
+        },
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270642
+    },
+    "3ffb8d2747ffcba48e449ddb6333b62e1682ac30": {
+      "imports": {
+        "__unresolved_0": {
+          "resolved": {
+            "type": "chunk",
+            "id": "6a5019a719a9014c047e67aa1cf34453ab8392ce"
+          },
+          "messages": []
+        },
+        "__unresolved_1": {
+          "resolved": {
+            "type": "chunk",
+            "id": "241eb0c6ae0d3c2184dd1d9fbbc646ba4347b68f"
+          },
+          "messages": []
+        },
+        "__unresolved_2": {
+          "resolved": {
+            "type": "chunk",
+            "id": "f69e59cb44e8bb30282e1b695a231d28ef86d6d4"
+          },
+          "messages": []
+        },
+        "__unresolved_3": {
+          "resolved": {
+            "type": "chunk",
+            "id": "5e1ea80a20f83ce161e42234c904d2e3292b9ad3"
+          },
+          "messages": []
+        },
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270657
+    },
+    "e4cfae81d00c0de7f3a62eec06314ffd0c972ab4": {
+      "imports": {
+        "__unresolved_0": {
+          "resolved": {
+            "type": "chunk",
+            "id": "6a5019a719a9014c047e67aa1cf34453ab8392ce"
+          },
+          "messages": []
+        },
+        "__unresolved_1": {
+          "resolved": {
+            "type": "chunk",
+            "id": "7e434d77364376d4f59a09c481157973fe02835b"
+          },
+          "messages": []
+        },
+        "__unresolved_2": {
+          "resolved": {
+            "type": "chunk",
+            "id": "a31dc91444111755725c70352f4f91e5616bd4db"
+          },
+          "messages": []
+        },
+        "__unresolved_3": {
+          "resolved": {
+            "type": "chunk",
+            "id": "cf04320523115a5a2ee1f69cac521dc0f0337ded"
+          },
+          "messages": []
+        },
+        "__unresolved_4": {
+          "resolved": {
+            "type": "chunk",
+            "id": "850a03a1e706724a925007bbf16ad05b6514a3a8"
+          },
+          "messages": []
+        },
+        "__unresolved_5": {
+          "resolved": {
+            "type": "chunk",
+            "id": "241eb0c6ae0d3c2184dd1d9fbbc646ba4347b68f"
+          },
+          "messages": []
+        },
+        "__unresolved_6": {
+          "resolved": {
+            "type": "chunk",
+            "id": "f69e59cb44e8bb30282e1b695a231d28ef86d6d4"
+          },
+          "messages": []
+        },
+        "__unresolved_7": {
+          "resolved": {
+            "type": "chunk",
+            "id": "f364fd9f1db92e51dc85e62a5c94a8da9085b432"
+          },
+          "messages": []
+        },
+        "__unresolved_8": {
+          "resolved": {
+            "type": "chunk",
+            "id": "ad4821a774aad32da111893bb39c4f1b3cc0ab89"
+          },
+          "messages": []
+        },
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270681
+    },
+    "7e434d77364376d4f59a09c481157973fe02835b": {
+      "imports": {
+        "__unresolved_0": {
+          "resolved": {
+            "type": "chunk",
+            "id": "6a5019a719a9014c047e67aa1cf34453ab8392ce"
+          },
+          "messages": []
+        },
+        "__unresolved_1": {
+          "resolved": {
+            "type": "chunk",
+            "id": "ad4821a774aad32da111893bb39c4f1b3cc0ab89"
+          },
+          "messages": []
+        },
+        "__unresolved_2": {
+          "resolved": {
+            "type": "chunk",
+            "id": "241eb0c6ae0d3c2184dd1d9fbbc646ba4347b68f"
+          },
+          "messages": []
+        },
+        "__unresolved_3": {
+          "resolved": {
+            "type": "chunk",
+            "id": "a31dc91444111755725c70352f4f91e5616bd4db"
+          },
+          "messages": []
+        },
+        "__unresolved_4": {
+          "resolved": {
+            "type": "chunk",
+            "id": "95574edfb93eb7502e724ba138433f10d41cbddb"
+          },
+          "messages": []
+        },
+        "__unresolved_5": {
+          "resolved": {
+            "type": "chunk",
+            "id": "cf04320523115a5a2ee1f69cac521dc0f0337ded"
+          },
+          "messages": []
+        },
+        "__unresolved_6": {
+          "resolved": {
+            "type": "chunk",
+            "id": "f69e59cb44e8bb30282e1b695a231d28ef86d6d4"
+          },
+          "messages": []
+        },
+        "__unresolved_7": {
+          "resolved": {
+            "type": "chunk",
+            "id": "3ffb8d2747ffcba48e449ddb6333b62e1682ac30"
+          },
+          "messages": []
+        },
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270732
+    },
+    "99b9ec077e952d430e4ce377d0063841eb2f898e": {
+      "imports": {
+        "__unresolved_0": {
+          "resolved": {
+            "type": "chunk",
+            "id": "6a5019a719a9014c047e67aa1cf34453ab8392ce"
+          },
+          "messages": []
+        },
+        "__unresolved_1": {
+          "resolved": {
+            "type": "chunk",
+            "id": "a31dc91444111755725c70352f4f91e5616bd4db"
+          },
+          "messages": []
+        },
+        "__unresolved_2": {
+          "resolved": {
+            "type": "chunk",
+            "id": "95574edfb93eb7502e724ba138433f10d41cbddb"
+          },
+          "messages": []
+        },
+        "__unresolved_3": {
+          "resolved": {
+            "type": "chunk",
+            "id": "cf04320523115a5a2ee1f69cac521dc0f0337ded"
+          },
+          "messages": []
+        },
+        "__unresolved_4": {
+          "resolved": {
+            "type": "chunk",
+            "id": "7e434d77364376d4f59a09c481157973fe02835b"
+          },
+          "messages": []
+        },
+        "__unresolved_5": {
+          "resolved": {
+            "type": "chunk",
+            "id": "241eb0c6ae0d3c2184dd1d9fbbc646ba4347b68f"
+          },
+          "messages": []
+        },
+        "__unresolved_6": {
+          "resolved": {
+            "type": "chunk",
+            "id": "f69e59cb44e8bb30282e1b695a231d28ef86d6d4"
+          },
+          "messages": []
+        },
+        "__unresolved_7": {
+          "resolved": {
+            "type": "chunk",
+            "id": "e4cfae81d00c0de7f3a62eec06314ffd0c972ab4"
+          },
+          "messages": []
+        },
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270752
+    },
+    "95574edfb93eb7502e724ba138433f10d41cbddb": {
+      "imports": {
+        "__unresolved_0": {
+          "resolved": {
+            "type": "chunk",
+            "id": "6a5019a719a9014c047e67aa1cf34453ab8392ce"
+          },
+          "messages": []
+        },
+        "__unresolved_1": {
+          "resolved": {
+            "type": "chunk",
+            "id": "3df7076875e0661975056b7ef202875c796a9dc4"
+          },
+          "messages": []
+        },
+        "__unresolved_2": {
+          "resolved": {
+            "type": "chunk",
+            "id": "f69e59cb44e8bb30282e1b695a231d28ef86d6d4"
+          },
+          "messages": []
+        },
+        "__unresolved_3": {
+          "resolved": {
+            "type": "chunk",
+            "id": "28f96c632e556c20f954f42a7c17efb3d6d8598f"
+          },
+          "messages": []
+        },
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270766
+    },
+    "a90765c979129257ceaaf3720783e6108e735bee": {
+      "imports": {
+        "__unresolved_0": {
+          "resolved": {
+            "type": "chunk",
+            "id": "6a5019a719a9014c047e67aa1cf34453ab8392ce"
+          },
+          "messages": []
+        },
+        "__unresolved_1": {
+          "resolved": {
+            "type": "chunk",
+            "id": "95574edfb93eb7502e724ba138433f10d41cbddb"
+          },
+          "messages": []
+        },
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270774
+    },
+    "a31dc91444111755725c70352f4f91e5616bd4db": {
+      "imports": {
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270779
+    },
+    "cf04320523115a5a2ee1f69cac521dc0f0337ded": {
+      "imports": {
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270784
+    },
+    "01636cff106c607491e7af322e5e9114fe37a83d": {
+      "imports": {
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270803
+    },
+    "850a03a1e706724a925007bbf16ad05b6514a3a8": {
+      "imports": {
+        "__unresolved_0": {
+          "resolved": {
+            "type": "chunk",
+            "id": "6a5019a719a9014c047e67aa1cf34453ab8392ce"
+          },
+          "messages": []
+        },
+        "__unresolved_1": {
+          "resolved": {
+            "type": "chunk",
+            "id": "01636cff106c607491e7af322e5e9114fe37a83d"
+          },
+          "messages": []
+        },
+        "__unresolved_2": {
+          "resolved": {
+            "type": "chunk",
+            "id": "f69e59cb44e8bb30282e1b695a231d28ef86d6d4"
+          },
+          "messages": []
+        },
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270811
+    },
+    "28f96c632e556c20f954f42a7c17efb3d6d8598f": {
+      "imports": {
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270827
+    },
+    "3ce46dd6371b8ef97a1de49bff35651d6af3ef59": {
+      "imports": {
+        "__unresolved_0": {
+          "resolved": {
+            "type": "chunk",
+            "id": "6a5019a719a9014c047e67aa1cf34453ab8392ce"
+          },
+          "messages": []
+        },
+        "__unresolved_1": {
+          "resolved": {
+            "type": "chunk",
+            "id": "cf04320523115a5a2ee1f69cac521dc0f0337ded"
+          },
+          "messages": []
+        },
+        "__unresolved_2": {
+          "resolved": {
+            "type": "chunk",
+            "id": "3df7076875e0661975056b7ef202875c796a9dc4"
+          },
+          "messages": []
+        },
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270837
+    },
+    "241eb0c6ae0d3c2184dd1d9fbbc646ba4347b68f": {
+      "imports": {
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270842
+    },
+    "f69e59cb44e8bb30282e1b695a231d28ef86d6d4": {
+      "imports": {
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270850
+    },
+    "3df7076875e0661975056b7ef202875c796a9dc4": {
+      "imports": {
+        "__unresolved_0": {
+          "resolved": {
+            "type": "chunk",
+            "id": "6a5019a719a9014c047e67aa1cf34453ab8392ce"
+          },
+          "messages": []
+        },
+        "__unresolved_1": {
+          "resolved": {
+            "type": "chunk",
+            "id": "ad4821a774aad32da111893bb39c4f1b3cc0ab89"
+          },
+          "messages": []
+        },
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270857
+    },
+    "f364fd9f1db92e51dc85e62a5c94a8da9085b432": {
+      "imports": {
+        "__unresolved_0": {
+          "resolved": {
+            "type": "chunk",
+            "id": "6a5019a719a9014c047e67aa1cf34453ab8392ce"
+          },
+          "messages": []
+        },
+        "__unresolved_1": {
+          "resolved": {
+            "type": "chunk",
+            "id": "f69e59cb44e8bb30282e1b695a231d28ef86d6d4"
+          },
+          "messages": []
+        },
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270866
+    },
+    "ad4821a774aad32da111893bb39c4f1b3cc0ab89": {
+      "imports": {
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270892
+    },
+    "e7b86d9c149451718471819e57b6d92dcf0d2f20": {
+      "imports": {
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270898
+    },
+    "2edc56358f27635d3d40b2723484cb7e3d951001": {
+      "imports": {
+        "__unresolved_0": {
+          "resolved": {
+            "type": "chunk",
+            "id": "6a5019a719a9014c047e67aa1cf34453ab8392ce"
+          },
+          "messages": []
+        },
+        "__unresolved_1": {
+          "resolved": {
+            "type": "chunk",
+            "id": "cf04320523115a5a2ee1f69cac521dc0f0337ded"
+          },
+          "messages": []
+        },
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270902
+    },
+    "f86daf7ed9939a19368a0447637a30488ec11146": {
+      "imports": {
+        "__unresolved_0": {
+          "resolved": {
+            "type": "chunk",
+            "id": "6a5019a719a9014c047e67aa1cf34453ab8392ce"
+          },
+          "messages": []
+        },
+        "__unresolved_1": {
+          "resolved": {
+            "type": "chunk",
+            "id": "ad4821a774aad32da111893bb39c4f1b3cc0ab89"
+          },
+          "messages": []
+        },
+        "__unresolved_2": {
+          "resolved": {
+            "type": "chunk",
+            "id": "e7b86d9c149451718471819e57b6d92dcf0d2f20"
+          },
+          "messages": []
+        },
+        "__unresolved_3": {
+          "resolved": {
+            "type": "chunk",
+            "id": "95574edfb93eb7502e724ba138433f10d41cbddb"
+          },
+          "messages": []
+        },
+        "__unresolved_4": {
+          "resolved": {
+            "type": "chunk",
+            "id": "cf04320523115a5a2ee1f69cac521dc0f0337ded"
+          },
+          "messages": []
+        },
+        "__unresolved_5": {
+          "resolved": {
+            "type": "chunk",
+            "id": "850a03a1e706724a925007bbf16ad05b6514a3a8"
+          },
+          "messages": []
+        },
+        "__unresolved_6": {
+          "resolved": {
+            "type": "chunk",
+            "id": "f364fd9f1db92e51dc85e62a5c94a8da9085b432"
+          },
+          "messages": []
+        },
+        "__unresolved_7": {
+          "resolved": {
+            "type": "chunk",
+            "id": "bf1e1ae8f53bf9f04a55b08fd7471b5bd49f6578"
+          },
+          "messages": []
+        },
+        "__unresolved_8": {
+          "resolved": {
+            "type": "chunk",
+            "id": "3df7076875e0661975056b7ef202875c796a9dc4"
+          },
+          "messages": []
+        },
+        "__unresolved_9": {
+          "resolved": {
+            "type": "chunk",
+            "id": "e4cfae81d00c0de7f3a62eec06314ffd0c972ab4"
+          },
+          "messages": []
+        },
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270912
+    },
+    "0a200405f20cd67dec6946c663bcf401b1808f96": {
+      "imports": {
+        "__unresolved_0": {
+          "resolved": {
+            "type": "chunk",
+            "id": "6a5019a719a9014c047e67aa1cf34453ab8392ce"
+          },
+          "messages": []
+        },
+        "__unresolved_1": {
+          "resolved": {
+            "type": "chunk",
+            "id": "95574edfb93eb7502e724ba138433f10d41cbddb"
+          },
+          "messages": []
+        },
+        "__unresolved_2": {
+          "resolved": {
+            "type": "chunk",
+            "id": "a31dc91444111755725c70352f4f91e5616bd4db"
+          },
+          "messages": []
+        },
+        "__unresolved_3": {
+          "resolved": {
+            "type": "chunk",
+            "id": "cf04320523115a5a2ee1f69cac521dc0f0337ded"
+          },
+          "messages": []
+        },
+        "__unresolved_4": {
+          "resolved": {
+            "type": "chunk",
+            "id": "241eb0c6ae0d3c2184dd1d9fbbc646ba4347b68f"
+          },
+          "messages": []
+        },
+        "__unresolved_5": {
+          "resolved": {
+            "type": "chunk",
+            "id": "f364fd9f1db92e51dc85e62a5c94a8da9085b432"
+          },
+          "messages": []
+        },
+        "__unresolved_6": {
+          "resolved": {
+            "type": "chunk",
+            "id": "bf1e1ae8f53bf9f04a55b08fd7471b5bd49f6578"
+          },
+          "messages": []
+        },
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270928
+    },
+    "5e1ea80a20f83ce161e42234c904d2e3292b9ad3": {
+      "imports": {
+        "__unresolved_0": {
+          "resolved": {
+            "type": "chunk",
+            "id": "6a5019a719a9014c047e67aa1cf34453ab8392ce"
+          },
+          "messages": []
+        },
+        "__unresolved_1": {
+          "resolved": {
+            "type": "chunk",
+            "id": "241eb0c6ae0d3c2184dd1d9fbbc646ba4347b68f"
+          },
+          "messages": []
+        },
+        "__unresolved_2": {
+          "resolved": {
+            "type": "chunk",
+            "id": "cf04320523115a5a2ee1f69cac521dc0f0337ded"
+          },
+          "messages": []
+        },
+        "__unresolved_3": {
+          "resolved": {
+            "type": "chunk",
+            "id": "bf1e1ae8f53bf9f04a55b08fd7471b5bd49f6578"
+          },
+          "messages": []
+        },
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270936
+    },
+    "c0cbd74f0d487adab2e833cf6ff2a5885770a40b": {
+      "imports": {
+        "__unresolved_0": {
+          "resolved": {
+            "type": "chunk",
+            "id": "bf1e1ae8f53bf9f04a55b08fd7471b5bd49f6578"
+          },
+          "messages": []
+        },
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270943
+    },
+    "804ab60f881206dd3ee2ebca78e464191f9ec8c8": {
+      "imports": {
+        "__unresolved_0": {
+          "resolved": {
+            "type": "chunk",
+            "id": "6a5019a719a9014c047e67aa1cf34453ab8392ce"
+          },
+          "messages": []
+        },
+        "__unresolved_1": {
+          "resolved": {
+            "type": "chunk",
+            "id": "241eb0c6ae0d3c2184dd1d9fbbc646ba4347b68f"
+          },
+          "messages": []
+        },
+        "__unresolved_2": {
+          "resolved": {
+            "type": "chunk",
+            "id": "ad4821a774aad32da111893bb39c4f1b3cc0ab89"
+          },
+          "messages": []
+        },
+        "__unresolved_3": {
+          "resolved": {
+            "type": "chunk",
+            "id": "95574edfb93eb7502e724ba138433f10d41cbddb"
+          },
+          "messages": []
+        },
+        "__unresolved_4": {
+          "resolved": {
+            "type": "chunk",
+            "id": "cf04320523115a5a2ee1f69cac521dc0f0337ded"
+          },
+          "messages": []
+        },
+        "__unresolved_5": {
+          "resolved": {
+            "type": "chunk",
+            "id": "3ffb8d2747ffcba48e449ddb6333b62e1682ac30"
+          },
+          "messages": []
+        },
+        "__unresolved_6": {
+          "resolved": {
+            "type": "chunk",
+            "id": "f69e59cb44e8bb30282e1b695a231d28ef86d6d4"
+          },
+          "messages": []
+        },
+        "__unresolved_7": {
+          "resolved": {
+            "type": "chunk",
+            "id": "a31dc91444111755725c70352f4f91e5616bd4db"
+          },
+          "messages": []
+        },
+        "__unresolved_8": {
+          "resolved": {
+            "type": "chunk",
+            "id": "f364fd9f1db92e51dc85e62a5c94a8da9085b432"
+          },
+          "messages": []
+        },
+        "__unresolved_9": {
+          "resolved": {
+            "type": "chunk",
+            "id": "bf1e1ae8f53bf9f04a55b08fd7471b5bd49f6578"
+          },
+          "messages": []
+        },
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270971
+    },
+    "5ae460069d6849eb86f3aef65f950f0bd2bfaf7d": {
+      "imports": {
+        "__unresolved_0": {
+          "resolved": {
+            "type": "chunk",
+            "id": "6a5019a719a9014c047e67aa1cf34453ab8392ce"
+          },
+          "messages": []
+        },
+        "__unresolved_1": {
+          "resolved": {
+            "type": "chunk",
+            "id": "f364fd9f1db92e51dc85e62a5c94a8da9085b432"
+          },
+          "messages": []
+        },
+        "__unresolved_2": {
+          "resolved": {
+            "type": "chunk",
+            "id": "a31dc91444111755725c70352f4f91e5616bd4db"
+          },
+          "messages": []
+        },
+        "__unresolved_3": {
+          "resolved": {
+            "type": "chunk",
+            "id": "95574edfb93eb7502e724ba138433f10d41cbddb"
+          },
+          "messages": []
+        },
+        "__unresolved_4": {
+          "resolved": {
+            "type": "chunk",
+            "id": "cf04320523115a5a2ee1f69cac521dc0f0337ded"
+          },
+          "messages": []
+        },
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270976
+    },
+    "e6fe1d949d7e591796e966b0cf2b0df864632e73": {
+      "imports": {
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270979
+    },
+    "0366cb0055db7b277fa0c9168de623b45ca331fc": {
+      "imports": {
+        "__unresolved_0": {
+          "resolved": {
+            "type": "chunk",
+            "id": "6a5019a719a9014c047e67aa1cf34453ab8392ce"
+          },
+          "messages": []
+        },
+        "__unresolved_1": {
+          "resolved": {
+            "type": "chunk",
+            "id": "241eb0c6ae0d3c2184dd1d9fbbc646ba4347b68f"
+          },
+          "messages": []
+        },
+        "__unresolved_2": {
+          "resolved": {
+            "type": "chunk",
+            "id": "e6fe1d949d7e591796e966b0cf2b0df864632e73"
+          },
+          "messages": []
+        },
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673270988
+    },
+    "0ee005c333741dc79c500fe58453826d725b02e5": {
+      "imports": {
+        "__unresolved_0": {
+          "resolved": {
+            "type": "chunk",
+            "id": "6a5019a719a9014c047e67aa1cf34453ab8392ce"
+          },
+          "messages": []
+        },
+        "__unresolved_1": {
+          "resolved": {
+            "type": "chunk",
+            "id": "ad4821a774aad32da111893bb39c4f1b3cc0ab89"
+          },
+          "messages": []
+        },
+        "__unresolved_2": {
+          "resolved": {
+            "type": "chunk",
+            "id": "f364fd9f1db92e51dc85e62a5c94a8da9085b432"
+          },
+          "messages": []
+        },
+        "__unresolved_3": {
+          "resolved": {
+            "type": "chunk",
+            "id": "241eb0c6ae0d3c2184dd1d9fbbc646ba4347b68f"
+          },
+          "messages": []
+        },
+        "__unresolved_4": {
+          "resolved": {
+            "type": "chunk",
+            "id": "a31dc91444111755725c70352f4f91e5616bd4db"
+          },
+          "messages": []
+        },
+        "__unresolved_5": {
+          "resolved": {
+            "type": "chunk",
+            "id": "95574edfb93eb7502e724ba138433f10d41cbddb"
+          },
+          "messages": []
+        },
+        "__unresolved_6": {
+          "resolved": {
+            "type": "chunk",
+            "id": "cf04320523115a5a2ee1f69cac521dc0f0337ded"
+          },
+          "messages": []
+        },
+        "__unresolved_7": {
+          "resolved": {
+            "type": "chunk",
+            "id": "0366cb0055db7b277fa0c9168de623b45ca331fc"
+          },
+          "messages": []
+        },
+        "__unresolved_8": {
+          "resolved": {
+            "type": "chunk",
+            "id": "bf1e1ae8f53bf9f04a55b08fd7471b5bd49f6578"
+          },
+          "messages": []
+        },
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673271008
+    },
+    "bf1e1ae8f53bf9f04a55b08fd7471b5bd49f6578": {
+      "imports": {
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673271013
+    },
+    "61286671e3d12d54571484c6e290e42ef22f362e": {
+      "imports": {
+        "__unresolved_0": {
+          "resolved": {
+            "type": "chunk",
+            "id": "bf1e1ae8f53bf9f04a55b08fd7471b5bd49f6578"
+          },
+          "messages": []
+        },
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673271018
+    },
+    "84639d4bc2bddd8982e721ea40ed41c7d590b27d": {
+      "imports": {
+        "__unresolved_0": {
+          "resolved": {
+            "type": "chunk",
+            "id": "bf1e1ae8f53bf9f04a55b08fd7471b5bd49f6578"
+          },
+          "messages": []
+        },
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673271025
+    },
+    "2d30e7faee10277331b9ad6ec524530570ab17d4": {
+      "imports": {
+        "__unresolved_0": {
+          "resolved": {
+            "type": "chunk",
+            "id": "bf1e1ae8f53bf9f04a55b08fd7471b5bd49f6578"
+          },
+          "messages": []
+        },
+        "cc": {
+          "resolved": {
+            "type": "chunk",
+            "id": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673271030
+    },
+    "6a5019a719a9014c047e67aa1cf34453ab8392ce": {
+      "imports": {},
+      "timestamp": 1776673271032
+    },
+    "6d8fd2b0177941b032ddc0733af48a561fb60657": {
+      "imports": {
+        "__unresolved_0": {
+          "resolved": {
+            "type": "chunk",
+            "id": "10f25daca5a1665545ebc4efbd45bd86fed6143e"
+          },
+          "messages": []
+        },
+        "__unresolved_1": {
+          "resolved": {
+            "type": "chunk",
+            "id": "936a458df8c410426dcbc8860ee5a32e64530057"
+          },
+          "messages": []
+        },
+        "__unresolved_10": {
+          "resolved": {
+            "type": "chunk",
+            "id": "3ffb8d2747ffcba48e449ddb6333b62e1682ac30"
+          },
+          "messages": []
+        },
+        "__unresolved_11": {
+          "resolved": {
+            "type": "chunk",
+            "id": "e4cfae81d00c0de7f3a62eec06314ffd0c972ab4"
+          },
+          "messages": []
+        },
+        "__unresolved_12": {
+          "resolved": {
+            "type": "chunk",
+            "id": "7e434d77364376d4f59a09c481157973fe02835b"
+          },
+          "messages": []
+        },
+        "__unresolved_13": {
+          "resolved": {
+            "type": "chunk",
+            "id": "99b9ec077e952d430e4ce377d0063841eb2f898e"
+          },
+          "messages": []
+        },
+        "__unresolved_14": {
+          "resolved": {
+            "type": "chunk",
+            "id": "95574edfb93eb7502e724ba138433f10d41cbddb"
+          },
+          "messages": []
+        },
+        "__unresolved_15": {
+          "resolved": {
+            "type": "chunk",
+            "id": "a90765c979129257ceaaf3720783e6108e735bee"
+          },
+          "messages": []
+        },
+        "__unresolved_16": {
+          "resolved": {
+            "type": "chunk",
+            "id": "a31dc91444111755725c70352f4f91e5616bd4db"
+          },
+          "messages": []
+        },
+        "__unresolved_17": {
+          "resolved": {
+            "type": "chunk",
+            "id": "cf04320523115a5a2ee1f69cac521dc0f0337ded"
+          },
+          "messages": []
+        },
+        "__unresolved_18": {
+          "resolved": {
+            "type": "chunk",
+            "id": "01636cff106c607491e7af322e5e9114fe37a83d"
+          },
+          "messages": []
+        },
+        "__unresolved_19": {
+          "resolved": {
+            "type": "chunk",
+            "id": "850a03a1e706724a925007bbf16ad05b6514a3a8"
+          },
+          "messages": []
+        },
+        "__unresolved_2": {
+          "resolved": {
+            "type": "chunk",
+            "id": "de51ae29bdc33d4721612db5b322a18ddcf7dd5c"
+          },
+          "messages": []
+        },
+        "__unresolved_20": {
+          "resolved": {
+            "type": "chunk",
+            "id": "28f96c632e556c20f954f42a7c17efb3d6d8598f"
+          },
+          "messages": []
+        },
+        "__unresolved_21": {
+          "resolved": {
+            "type": "chunk",
+            "id": "3ce46dd6371b8ef97a1de49bff35651d6af3ef59"
+          },
+          "messages": []
+        },
+        "__unresolved_22": {
+          "resolved": {
+            "type": "chunk",
+            "id": "241eb0c6ae0d3c2184dd1d9fbbc646ba4347b68f"
+          },
+          "messages": []
+        },
+        "__unresolved_23": {
+          "resolved": {
+            "type": "chunk",
+            "id": "f69e59cb44e8bb30282e1b695a231d28ef86d6d4"
+          },
+          "messages": []
+        },
+        "__unresolved_24": {
+          "resolved": {
+            "type": "chunk",
+            "id": "3df7076875e0661975056b7ef202875c796a9dc4"
+          },
+          "messages": []
+        },
+        "__unresolved_25": {
+          "resolved": {
+            "type": "chunk",
+            "id": "f364fd9f1db92e51dc85e62a5c94a8da9085b432"
+          },
+          "messages": []
+        },
+        "__unresolved_26": {
+          "resolved": {
+            "type": "chunk",
+            "id": "ad4821a774aad32da111893bb39c4f1b3cc0ab89"
+          },
+          "messages": []
+        },
+        "__unresolved_27": {
+          "resolved": {
+            "type": "chunk",
+            "id": "e7b86d9c149451718471819e57b6d92dcf0d2f20"
+          },
+          "messages": []
+        },
+        "__unresolved_28": {
+          "resolved": {
+            "type": "chunk",
+            "id": "2edc56358f27635d3d40b2723484cb7e3d951001"
+          },
+          "messages": []
+        },
+        "__unresolved_29": {
+          "resolved": {
+            "type": "chunk",
+            "id": "f86daf7ed9939a19368a0447637a30488ec11146"
+          },
+          "messages": []
+        },
+        "__unresolved_3": {
+          "resolved": {
+            "type": "chunk",
+            "id": "f84f3b58ec61e2a9c03c5f86bacdfd0d6a2a3647"
+          },
+          "messages": []
+        },
+        "__unresolved_30": {
+          "resolved": {
+            "type": "chunk",
+            "id": "0a200405f20cd67dec6946c663bcf401b1808f96"
+          },
+          "messages": []
+        },
+        "__unresolved_31": {
+          "resolved": {
+            "type": "chunk",
+            "id": "5e1ea80a20f83ce161e42234c904d2e3292b9ad3"
+          },
+          "messages": []
+        },
+        "__unresolved_32": {
+          "resolved": {
+            "type": "chunk",
+            "id": "c0cbd74f0d487adab2e833cf6ff2a5885770a40b"
+          },
+          "messages": []
+        },
+        "__unresolved_33": {
+          "resolved": {
+            "type": "chunk",
+            "id": "804ab60f881206dd3ee2ebca78e464191f9ec8c8"
+          },
+          "messages": []
+        },
+        "__unresolved_34": {
+          "resolved": {
+            "type": "chunk",
+            "id": "5ae460069d6849eb86f3aef65f950f0bd2bfaf7d"
+          },
+          "messages": []
+        },
+        "__unresolved_35": {
+          "resolved": {
+            "type": "chunk",
+            "id": "e6fe1d949d7e591796e966b0cf2b0df864632e73"
+          },
+          "messages": []
+        },
+        "__unresolved_36": {
+          "resolved": {
+            "type": "chunk",
+            "id": "0366cb0055db7b277fa0c9168de623b45ca331fc"
+          },
+          "messages": []
+        },
+        "__unresolved_37": {
+          "resolved": {
+            "type": "chunk",
+            "id": "0ee005c333741dc79c500fe58453826d725b02e5"
+          },
+          "messages": []
+        },
+        "__unresolved_38": {
+          "resolved": {
+            "type": "chunk",
+            "id": "bf1e1ae8f53bf9f04a55b08fd7471b5bd49f6578"
+          },
+          "messages": []
+        },
+        "__unresolved_39": {
+          "resolved": {
+            "type": "chunk",
+            "id": "61286671e3d12d54571484c6e290e42ef22f362e"
+          },
+          "messages": []
+        },
+        "__unresolved_4": {
+          "resolved": {
+            "type": "chunk",
+            "id": "60dfea53e1c17502cf4f0661946a964ad3ff0296"
+          },
+          "messages": []
+        },
+        "__unresolved_40": {
+          "resolved": {
+            "type": "chunk",
+            "id": "84639d4bc2bddd8982e721ea40ed41c7d590b27d"
+          },
+          "messages": []
+        },
+        "__unresolved_41": {
+          "resolved": {
+            "type": "chunk",
+            "id": "2d30e7faee10277331b9ad6ec524530570ab17d4"
+          },
+          "messages": []
+        },
+        "__unresolved_5": {
+          "resolved": {
+            "type": "chunk",
+            "id": "c107986e77a987fe49f2e4b1c0dcc489194dbd3f"
+          },
+          "messages": []
+        },
+        "__unresolved_6": {
+          "resolved": {
+            "type": "chunk",
+            "id": "c409ae7f05abd89255b5d9018ee6e7dcda2c480e"
+          },
+          "messages": []
+        },
+        "__unresolved_7": {
+          "resolved": {
+            "type": "chunk",
+            "id": "fb7a1f87088f0348b43aa126bd425d50ee616eb0"
+          },
+          "messages": []
+        },
+        "__unresolved_8": {
+          "resolved": {
+            "type": "chunk",
+            "id": "50c8b98ccf4ffd4532c136d8253c7c01c994c0a6"
+          },
+          "messages": []
+        },
+        "__unresolved_9": {
+          "resolved": {
+            "type": "chunk",
+            "id": "4aeea3de7eda0a977005df1234b8b384f90d0d82"
+          },
+          "messages": []
+        }
+      },
+      "timestamp": 1776673273002
+    }
+  },
+  "entries": {
+    "cce:/internal/x/cc": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b",
+    "cce:/internal/x/prerequisite-imports": "6d8fd2b0177941b032ddc0733af48a561fb60657",
+    "file:///Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-dof-pass.ts": "10f25daca5a1665545ebc4efbd45bd86fed6143e",
+    "file:///Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-pass.ts": "936a458df8c410426dcbc8860ee5a32e64530057",
+    "file:///Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-settings.ts": "de51ae29bdc33d4721612db5b322a18ddcf7dd5c",
+    "file:///Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline-types.ts": "f84f3b58ec61e2a9c03c5f86bacdfd0d6a2a3647",
+    "file:///Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/default_renderpipeline/builtin-pipeline.ts": "60dfea53e1c17502cf4f0661946a964ad3ff0296",
+    "file:///Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/tools/debug-view-runtime-control.ts": "c107986e77a987fe49f2e4b1c0dcc489194dbd3f",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/migrate-canvas.ts": "c409ae7f05abd89255b5d9018ee6e7dcda2c480e",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/resources/i18n/en.ts": "fb7a1f87088f0348b43aa126bd425d50ee616eb0",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/resources/i18n/zh.ts": "50c8b98ccf4ffd4532c136d8253c7c01c994c0a6",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/script/bg.ts": "4aeea3de7eda0a977005df1234b8b384f90d0d82",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/script/fight/effectManager.ts": "3ffb8d2747ffcba48e449ddb6333b62e1682ac30",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/script/fight/fightManager.ts": "e4cfae81d00c0de7f3a62eec06314ffd0c972ab4",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/script/fight/fruit.ts": "7e434d77364376d4f59a09c481157973fe02835b",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/script/fight/mouseControl.ts": "99b9ec077e952d430e4ce377d0063841eb2f898e",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/script/framework/audioManager.ts": "95574edfb93eb7502e724ba138433f10d41cbddb",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/script/framework/btnAdapter.ts": "a90765c979129257ceaaf3720783e6108e735bee",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/script/framework/clientEvent.ts": "a31dc91444111755725c70352f4f91e5616bd4db",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/script/framework/constant.ts": "cf04320523115a5a2ee1f69cac521dc0f0337ded",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/script/framework/csvManager.ts": "01636cff106c607491e7af322e5e9114fe37a83d",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/script/framework/localConfig.ts": "850a03a1e706724a925007bbf16ad05b6514a3a8",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/script/framework/lodash.ts": "28f96c632e556c20f954f42a7c17efb3d6d8598f",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/script/framework/playerData.ts": "3ce46dd6371b8ef97a1de49bff35651d6af3ef59",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/script/framework/poolManager.ts": "241eb0c6ae0d3c2184dd1d9fbbc646ba4347b68f",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/script/framework/resourceUtil.ts": "f69e59cb44e8bb30282e1b695a231d28ef86d6d4",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/script/framework/storageManager.ts": "3df7076875e0661975056b7ef202875c796a9dc4",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/script/framework/uiManager.ts": "f364fd9f1db92e51dc85e62a5c94a8da9085b432",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/script/framework/util.ts": "ad4821a774aad32da111893bb39c4f1b3cc0ab89",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/script/framework/wxAdapter.ts": "e7b86d9c149451718471819e57b6d92dcf0d2f20",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/script/login.ts": "2edc56358f27635d3d40b2723484cb7e3d951001",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/script/main.ts": "f86daf7ed9939a19368a0447637a30488ec11146",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/script/ui/choose/choose.ts": "0a200405f20cd67dec6946c663bcf401b1808f96",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/script/ui/common/fightTip.ts": "5e1ea80a20f83ce161e42234c904d2e3292b9ad3",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/script/ui/common/specialHit.ts": "c0cbd74f0d487adab2e833cf6ff2a5885770a40b",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/script/ui/fight/fightUI.ts": "804ab60f881206dd3ee2ebca78e464191f9ec8c8",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/script/ui/pause/pause.ts": "5ae460069d6849eb86f3aef65f950f0bd2bfaf7d",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/script/ui/settlement/numItem.ts": "e6fe1d949d7e591796e966b0cf2b0df864632e73",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/script/ui/settlement/numScroll.ts": "0366cb0055db7b277fa0c9168de623b45ca331fc",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/assets/script/ui/settlement/settlement.ts": "0ee005c333741dc79c500fe58453826d725b02e5",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/extensions/i18n/assets/LanguageData.ts": "bf1e1ae8f53bf9f04a55b08fd7471b5bd49f6578",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/extensions/i18n/assets/LocalizedLabel.ts": "61286671e3d12d54571484c6e290e42ef22f362e",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/extensions/i18n/assets/LocalizedMaterial.ts": "84639d4bc2bddd8982e721ea40ed41c7d590b27d",
+    "file:///Users/lockexu/Documents/gitProject/showcase-fruit-flash/extensions/i18n/assets/LocalizedSprite.ts": "2d30e7faee10277331b9ad6ec524530570ab17d4"
+  }
+}

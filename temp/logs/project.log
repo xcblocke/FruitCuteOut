@@ -1,0 +1,23 @@
+4-20-2026 16:20:55 - log: Load engine in /Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine
+4-20-2026 16:20:55 - log: Register native engine in /Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/resources/3d/engine/native
+4-20-2026 16:20:56 - log: Request namespace: device-list
+4-20-2026 16:21:13 - log: [Scene] meshopt wasm decoder initialized
+4-20-2026 16:21:13 - log: [Scene] [box2d]:box2d wasm lib loaded.
+4-20-2026 16:21:13 - log: [Scene] [bullet]:bullet wasm lib loaded.
+4-20-2026 16:21:13 - log: [Scene] [PHYSICS]: using builtin.
+4-20-2026 16:21:13 - log: [Scene] Cocos Creator v3.8.6
+4-20-2026 16:21:13 - log: [Scene] Using legacy pipeline
+4-20-2026 16:21:13 - log: [Scene] Forward render pipeline initialized.
+4-20-2026 16:21:13 - log: [Scene] [PHYSICS]: switch from builtin to bullet.
+4-20-2026 16:21:13 - log: [Scene] [PHYSICS2D]: switch from box2d-wasm to builtin.
+4-20-2026 16:31:38 - warn: [Assets] Invalid Bundle config ID auto_21pel5J0dOmbZhlU6r1meG in bundle db://assets/res, the bundle config will use the default config {"compressionType":"merge_dep","isRemote":false,"priority":1,"name":"res","root":"db://assets/res","dest":"/Users/lockexu/Documents/gitProject/showcase-fruit-flash/build/preview/assets/res","scriptDest":"/Users/lockexu/Documents/gitProject/showcase-fruit-flash/build/preview/assets/res/index.js","debug":true}Warn: [Assets] Invalid Bundle config ID auto_21pel5J0dOmbZhlU6r1meG in bundle db://assets/res, the bundle config will use the default config {"compressionType":"merge_dep","isRemote":false,"priority":1,"name":"res","root":"db://assets/res","dest":"/Users/lockexu/Documents/gitProject/showcase-fruit-flash/build/preview/assets/res","scriptDest":"/Users/lockexu/Documents/gitProject/showcase-fruit-flash/build/preview/assets/res/index.js","debug":true}
+    at console.warn (/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/app.asar/node_modules/@sentry/src/instrument/console.ts:40:20)
+    at NewConsole.warn (/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/app.asar/builtin/asset-db/dist/worker/console.ccc:1:1510)
+    at BundleManager.patchProjectBundleConfig (/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/app.asar/builtin/builder/dist/worker/builder/asset-handler/bundle/index.ccc:1:8617)
+    at /Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/app.asar/builtin/builder/dist/worker/builder/asset-handler/bundle/index.ccc:1:5927
+    at Array.forEach (<anonymous>)
+    at BundleManager.initBundle (/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/app.asar/builtin/builder/dist/worker/builder/asset-handler/bundle/index.ccc:1:5908)
+    at BuildTask.initBundleManager (/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/app.asar/builtin/builder/dist/worker/builder/index.ccc:1:8304)
+    at BuildTask.getPreviewSettings (/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/app.asar/builtin/builder/dist/worker/builder/index.ccc:1:9196)
+    at getPreviewSettings (/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/app.asar/builtin/builder/dist/worker/index.ccc:1:6165)
+    at Ipc.<anonymous> (/Applications/Cocos/Creator/3.8.6/CocosCreator.app/Contents/Resources/app.asar/builtin/builder/dist/worker/msg-util.ccc:1:210)

@@ -1,0 +1,131 @@
+{
+  "__type__": "cc.BitmapFont",
+  "_name": "fightFontRed",
+  "_objFlags": 0,
+  "__editorExtras__": {},
+  "_native": "",
+  "fntDataStr": "",
+  "spriteFrame": {
+    "__uuid__": "faedf419-2ac3-42cb-b138-5337ee251a80@f9941",
+    "__expectedType__": "cc.SpriteFrame"
+  },
+  "fontSize": 32,
+  "fntConfig": {
+    "commonHeight": 32,
+    "fontSize": 32,
+    "atlasName": "fightFontRed_0.png",
+    "fontDefDictionary": {
+      "48": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 54,
+          "height": 72
+        },
+        "xOffset": 0,
+        "yOffset": 0,
+        "xAdvance": 54
+      },
+      "49": {
+        "rect": {
+          "x": 109,
+          "y": 73,
+          "width": 50,
+          "height": 70
+        },
+        "xOffset": 0,
+        "yOffset": 0,
+        "xAdvance": 50
+      },
+      "50": {
+        "rect": {
+          "x": 274,
+          "y": 0,
+          "width": 53,
+          "height": 71
+        },
+        "xOffset": 0,
+        "yOffset": 0,
+        "xAdvance": 53
+      },
+      "51": {
+        "rect": {
+          "x": 220,
+          "y": 0,
+          "width": 53,
+          "height": 72
+        },
+        "xOffset": 0,
+        "yOffset": 0,
+        "xAdvance": 53
+      },
+      "52": {
+        "rect": {
+          "x": 0,
+          "y": 73,
+          "width": 54,
+          "height": 70
+        },
+        "xOffset": 0,
+        "yOffset": 0,
+        "xAdvance": 54
+      },
+      "53": {
+        "rect": {
+          "x": 328,
+          "y": 0,
+          "width": 53,
+          "height": 71
+        },
+        "xOffset": 0,
+        "yOffset": 0,
+        "xAdvance": 53
+      },
+      "54": {
+        "rect": {
+          "x": 55,
+          "y": 0,
+          "width": 54,
+          "height": 72
+        },
+        "xOffset": 0,
+        "yOffset": 0,
+        "xAdvance": 54
+      },
+      "55": {
+        "rect": {
+          "x": 55,
+          "y": 73,
+          "width": 53,
+          "height": 70
+        },
+        "xOffset": 0,
+        "yOffset": 0,
+        "xAdvance": 53
+      },
+      "56": {
+        "rect": {
+          "x": 110,
+          "y": 0,
+          "width": 54,
+          "height": 72
+        },
+        "xOffset": 0,
+        "yOffset": 0,
+        "xAdvance": 54
+      },
+      "57": {
+        "rect": {
+          "x": 165,
+          "y": 0,
+          "width": 54,
+          "height": 72
+        },
+        "xOffset": 0,
+        "yOffset": 0,
+        "xAdvance": 54
+      }
+    },
+    "kerningDict": {}
+  }
+}

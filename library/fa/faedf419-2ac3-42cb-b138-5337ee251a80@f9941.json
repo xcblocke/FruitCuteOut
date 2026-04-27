@@ -1,0 +1,90 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "fightFontRed_0",
+    "atlas": "",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 381,
+      "height": 143
+    },
+    "offset": {
+      "x": -9.5,
+      "y": 28.5
+    },
+    "originalSize": {
+      "width": 400,
+      "height": 200
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "vertices": {
+      "rawPosition": [
+        -190.5,
+        -71.5,
+        0,
+        190.5,
+        -71.5,
+        0,
+        -190.5,
+        71.5,
+        0,
+        190.5,
+        71.5,
+        0
+      ],
+      "indexes": [
+        0,
+        1,
+        2,
+        2,
+        1,
+        3
+      ],
+      "uv": [
+        0,
+        200,
+        381,
+        200,
+        0,
+        57,
+        381,
+        57
+      ],
+      "nuv": [
+        0,
+        0.285,
+        0.9525,
+        0.285,
+        0,
+        1,
+        0.9525,
+        1
+      ],
+      "minPos": {
+        "x": -190.5,
+        "y": -71.5,
+        "z": 0
+      },
+      "maxPos": {
+        "x": 190.5,
+        "y": 71.5,
+        "z": 0
+      }
+    },
+    "texture": "faedf419-2ac3-42cb-b138-5337ee251a80@6c48a",
+    "packable": true,
+    "pixelsToUnit": 100,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "meshType": 0
+  }
+}

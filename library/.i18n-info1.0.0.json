@@ -1,0 +1,34 @@
+{
+  "version": "1.0.0",
+  "map": {
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/extensions/i18n/assets/LanguageData.ts": {
+      "time": 1776671970206.2234,
+      "uuid": "b3f015f8-224e-4b11-b20f-29766bdc9583"
+    },
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/extensions/i18n/assets/LocalizedLabel.ts": {
+      "time": 1776671970206.327,
+      "uuid": "edf98407-d83d-4052-80ab-b5095bc45ad4"
+    },
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/extensions/i18n/assets/LocalizedMaterial.ts": {
+      "time": 1776671970206.436,
+      "uuid": "35069a83-5cf1-4be3-b129-d69f962ef45d"
+    },
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/extensions/i18n/assets/LocalizedSprite.ts": {
+      "time": 1776671970206.528,
+      "uuid": "c05c2e42-e313-40ba-9598-301f77b48ce9"
+    },
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/extensions/i18n/assets/LanguageData.ts.meta": {
+      "time": 1776673270373.9294
+    },
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/extensions/i18n/assets/LocalizedLabel.ts.meta": {
+      "time": 1776673270374.0903
+    },
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/extensions/i18n/assets/LocalizedMaterial.ts.meta": {
+      "time": 1776673270374.195
+    },
+    "/Users/lockexu/Documents/gitProject/showcase-fruit-flash/extensions/i18n/assets/LocalizedSprite.ts.meta": {
+      "time": 1776673270374.266
+    }
+  },
+  "missing": {}
+}

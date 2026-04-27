@@ -1,0 +1,90 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "chooseFont02",
+    "atlas": "",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 261,
+      "height": 105
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "originalSize": {
+      "width": 261,
+      "height": 105
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "vertices": {
+      "rawPosition": [
+        -130.5,
+        -52.5,
+        0,
+        130.5,
+        -52.5,
+        0,
+        -130.5,
+        52.5,
+        0,
+        130.5,
+        52.5,
+        0
+      ],
+      "indexes": [
+        0,
+        1,
+        2,
+        2,
+        1,
+        3
+      ],
+      "uv": [
+        0,
+        105,
+        261,
+        105,
+        0,
+        0,
+        261,
+        0
+      ],
+      "nuv": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "minPos": {
+        "x": -130.5,
+        "y": -52.5,
+        "z": 0
+      },
+      "maxPos": {
+        "x": 130.5,
+        "y": 52.5,
+        "z": 0
+      }
+    },
+    "texture": "40cc6ff0-d471-4bba-9a67-70857575479c@6c48a",
+    "packable": true,
+    "pixelsToUnit": 100,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "meshType": 0
+  }
+}

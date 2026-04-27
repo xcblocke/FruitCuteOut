@@ -1,0 +1,369 @@
+{
+    "asset": {
+        "generator": "FBX2glTF v0.9.7",
+        "version": "2.0"
+    },
+    "scene": 0,
+    "buffers": [
+        {
+            "byteLength": 216496,
+            "uri": "buffer.bin"
+        }
+    ],
+    "bufferViews": [
+        {
+            "buffer": 0,
+            "byteLength": 14604,
+            "byteOffset": 0,
+            "target": 34963
+        },
+        {
+            "buffer": 0,
+            "byteLength": 30600,
+            "byteOffset": 14604,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteLength": 30600,
+            "byteOffset": 45204,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteLength": 20400,
+            "byteOffset": 75804,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteLength": 3624,
+            "byteOffset": 96204,
+            "target": 34963
+        },
+        {
+            "buffer": 0,
+            "byteLength": 8112,
+            "byteOffset": 99828,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteLength": 8112,
+            "byteOffset": 107940,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteLength": 5408,
+            "byteOffset": 116052,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteLength": 17532,
+            "byteOffset": 121460,
+            "target": 34963
+        },
+        {
+            "buffer": 0,
+            "byteLength": 29064,
+            "byteOffset": 138992,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteLength": 29064,
+            "byteOffset": 168056,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteLength": 19376,
+            "byteOffset": 197120,
+            "target": 34962
+        }
+    ],
+    "scenes": [
+        {
+            "name": "Root Scene",
+            "nodes": [
+                0
+            ]
+        }
+    ],
+    "accessors": [
+        {
+            "componentType": 5123,
+            "type": "SCALAR",
+            "count": 7302,
+            "bufferView": 0,
+            "byteOffset": 0
+        },
+        {
+            "componentType": 5126,
+            "type": "VEC3",
+            "count": 2550,
+            "bufferView": 1,
+            "byteOffset": 0,
+            "min": [
+                -0.000139675321406685,
+                -0.0109089016914368,
+                -0.0112182796001434
+            ],
+            "max": [
+                0.0230780374258757,
+                0.0109089016914368,
+                0.0112182777374983
+            ]
+        },
+        {
+            "componentType": 5126,
+            "type": "VEC3",
+            "count": 2550,
+            "bufferView": 2,
+            "byteOffset": 0
+        },
+        {
+            "componentType": 5126,
+            "type": "VEC2",
+            "count": 2550,
+            "bufferView": 3,
+            "byteOffset": 0
+        },
+        {
+            "componentType": 5123,
+            "type": "SCALAR",
+            "count": 1812,
+            "bufferView": 4,
+            "byteOffset": 0
+        },
+        {
+            "componentType": 5126,
+            "type": "VEC3",
+            "count": 676,
+            "bufferView": 5,
+            "byteOffset": 0,
+            "min": [
+                -0.00929888710379601,
+                -0.00777555769309402,
+                -0.00777555629611015
+            ],
+            "max": [
+                8.0745664376991e-08,
+                0.00777555769309402,
+                0.00777555769309402
+            ]
+        },
+        {
+            "componentType": 5126,
+            "type": "VEC3",
+            "count": 676,
+            "bufferView": 6,
+            "byteOffset": 0
+        },
+        {
+            "componentType": 5126,
+            "type": "VEC2",
+            "count": 676,
+            "bufferView": 7,
+            "byteOffset": 0
+        },
+        {
+            "componentType": 5123,
+            "type": "SCALAR",
+            "count": 8766,
+            "bufferView": 8,
+            "byteOffset": 0
+        },
+        {
+            "componentType": 5126,
+            "type": "VEC3",
+            "count": 2422,
+            "bufferView": 9,
+            "byteOffset": 0,
+            "min": [
+                -0.00929888710379601,
+                -0.0109089016914368,
+                -0.011218280531466
+            ],
+            "max": [
+                0.0230780374258757,
+                0.0109089016914368,
+                0.0112182768061757
+            ]
+        },
+        {
+            "componentType": 5126,
+            "type": "VEC3",
+            "count": 2422,
+            "bufferView": 10,
+            "byteOffset": 0
+        },
+        {
+            "componentType": 5126,
+            "type": "VEC2",
+            "count": 2422,
+            "bufferView": 11,
+            "byteOffset": 0
+        }
+    ],
+    "samplers": [
+        {}
+    ],
+    "materials": [
+        {
+            "name": "pineapple",
+            "alphaMode": "OPAQUE",
+            "extras": {
+                "fromFBX": {
+                    "shadingModel": "Phong",
+                    "isTruePBR": false
+                }
+            },
+            "pbrMetallicRoughness": {
+                "baseColorFactor": [
+                    0.587999999523163,
+                    0.587999999523163,
+                    0.587999999523163,
+                    1.0
+                ],
+                "metallicFactor": 0.400000005960464,
+                "roughnessFactor": 0.70710676908493
+            }
+        }
+    ],
+    "meshes": [
+        {
+            "name": "pineapple01",
+            "primitives": [
+                {
+                    "material": 0,
+                    "mode": 4,
+                    "attributes": {
+                        "NORMAL": 2,
+                        "POSITION": 1,
+                        "TEXCOORD_0": 3
+                    },
+                    "indices": 0
+                }
+            ]
+        },
+        {
+            "name": "pineapple02",
+            "primitives": [
+                {
+                    "material": 0,
+                    "mode": 4,
+                    "attributes": {
+                        "NORMAL": 6,
+                        "POSITION": 5,
+                        "TEXCOORD_0": 7
+                    },
+                    "indices": 4
+                }
+            ]
+        },
+        {
+            "name": "pineapple",
+            "primitives": [
+                {
+                    "material": 0,
+                    "mode": 4,
+                    "attributes": {
+                        "NORMAL": 10,
+                        "POSITION": 9,
+                        "TEXCOORD_0": 11
+                    },
+                    "indices": 8
+                }
+            ]
+        }
+    ],
+    "nodes": [
+        {
+            "name": "RootNode",
+            "translation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "children": [
+                1,
+                2,
+                3
+            ]
+        },
+        {
+            "name": "pineapple01",
+            "translation": [
+                0.0,
+                0.0,
+                4.91646675384488e-17
+            ],
+            "rotation": [
+                2.1855694143369e-08,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "mesh": 0
+        },
+        {
+            "name": "pineapple02",
+            "translation": [
+                0.0,
+                0.0,
+                4.91646675384488e-17
+            ],
+            "rotation": [
+                2.1855694143369e-08,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "mesh": 1
+        },
+        {
+            "name": "pineapple",
+            "translation": [
+                0.0,
+                0.0,
+                4.91646675384488e-17
+            ],
+            "rotation": [
+                2.1855694143369e-08,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "mesh": 2
+        }
+    ]
+}
